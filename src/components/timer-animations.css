@@ -1,0 +1,29 @@
+
+@keyframes bounce-in {
+  0% { transform: scale(0.3); opacity: 0; }
+  50% { transform: scale(1.05); }
+  70% { transform: scale(0.9); }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes text-gradient {
+  from { background-position: 0% center; }
+  to { background-position: -300% center; }
+}
+
+.animate-text-gradient {
+  animation: text-gradient 3s linear infinite;
+}
+
+.bg-300\% {
+  background-size: 300% ;
+}
+
+.animate-slide-in-left {
+  animation: slide-in-left 0.5s ease-out forwards;
+}
+
+@keyframes slide-in-left {
+  from { transform: translateX(-100%); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
